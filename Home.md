@@ -1,1 +1,1 @@
-Welcome to the alt-tag-manager wiki!
+Documentation on how to use this script.
