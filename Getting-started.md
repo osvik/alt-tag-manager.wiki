@@ -25,4 +25,10 @@ At the end of the container.js file start the container:
 container.start();
 ```
 
+## Triggers, tags and the dataLayer object
 
+The alt-tag-manager works similarly to other tag management systems, but not exactly the same.
+
+- **Triggers** watch the page. It can be clicks, form interactions the page load or many other events. Once something they are listening to happens they send a message to the tags.
+- **Tags** typically send information to Analytics, tracking or other services when they receive a certain message.
+- **The datalayer object** is the format of the message triggers send to tags.
