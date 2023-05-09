@@ -19,7 +19,7 @@ Create a container:
 const container = Object.create(tagManager);
 ```
 
-At the end of the container.js file start the container:
+At the end of the `container.js` file start the container:
 
 ```javascript
 container.start();
@@ -32,3 +32,31 @@ The alt-tag-manager works similarly to other tag management systems, but not exa
 - **Triggers** watch the page. It can be clicks, form interactions the page load or many other events. Once something they are listening to happens they send a message to the tags.
 - **Tags** typically send information to Analytics, tracking or other services when they receive a certain message.
 - **The datalayer object** is the format of the message triggers send to tags.
+
+## Create a simple trigger
+
+Let's create a simple trigger in `container.js` that will allow us to track clicks in the web's photo carousel:
+
+```javascript
+container.trigger("click", ".carousel", {
+    "event": "click",
+    "element": "photo carousel"
+});
+```
+
+To test the trigger go to the page, click in the carousel and then open the developer console. Then type:
+
+```javascript
+dataLayer
+```
+
+In the dataLayer array one of the last elements should be:
+
+```javascript
+{
+    "event": "click",
+    "element": "photo carousel"
+}
+```
+
+You have just created your first trigger, but a trigger won't do anything without one or more tags that act on it.
