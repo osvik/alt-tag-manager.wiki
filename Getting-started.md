@@ -60,3 +60,8 @@ In the dataLayer array one of the last elements should be:
 ```
 
 You have just created your first trigger, but a trigger won't do anything without one or more tags that act on it.
+
+But first let's explain `container.trigger`:
+- The 1st parameter is the DOM event, in this example `click`
+- The 2nd parameter is the CSS selector. If it's empty ("") it will listen to the window object
+- The 3rd parameter is an object with one or as many key value pairs as you want. Often one is the `event` but it's not required
