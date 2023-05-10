@@ -63,5 +63,23 @@ You have just created your first trigger, but a trigger won't do anything withou
 
 But first let's explain `container.trigger`:
 - The 1st parameter is the [DOM event](https://developer.mozilla.org/en-US/docs/Web/Events#event_listing), in this example `click`
-- The 2nd parameter is the CSS selector. If it's empty ("") it will listen to the window object
-- The 3rd parameter is an object with one or as many key value pairs as you want. Often one is the `event` but it's not required
+- The 2nd parameter is the CSS selector. In the example above it's an element with the `carousel` class. If this parameter is empty ("") it will listen to the window object.
+- The 3rd parameter is an object with one or as many key value pairs as you want. Often one key `event` but it's not required.
+
+## Create a simple tag
+
+Let's create a simple example tag example for the trigger above:
+
+```javascript
+container.tag(function(params) {
+    if (
+        params.event === "click" && params.element === "photo carousel"
+    ) {
+        alert("You have clicked in the photo carousel in the page: " + container.variables.title);
+    }
+});
+```
+
+A tag usually has 2 sections:
+1. A condition when the tag executes that may include conditions based on key/values in the dataLayer or anything accessible trough JavaScript 
+2. The code to execute that may include values of the dataLayer, variables or anything accessible trough JavaScript.
