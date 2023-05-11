@@ -36,4 +36,7 @@ They can be used in tags, both on the condition or procedure section. They can a
 
 #### Minute
 
+#### Timezone
+
+#### Timezone offset
 
