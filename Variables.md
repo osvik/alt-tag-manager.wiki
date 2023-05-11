@@ -8,35 +8,99 @@ They can be used in tags, both on the condition or procedure section. They can a
 
 #### Path
 
+```javascript
+
+```
+
 #### Title
+
+```javascript
+
+```
 
 #### Referrer
 
+```javascript
+
+```
+
 #### Origin
+
+```javascript
+
+```
 
 #### Hash
 
+```javascript
+
+```
+
 #### Param
 
+```javascript
+
+```
+
 #### Form values
+
+```javascript
+
+```
 
 ### Current date + time (in the user's timezone)
 
 #### Date
 
+```javascript
+
+```
+
 #### Year
+
+```javascript
+
+```
 
 #### Month
 
+```javascript
+
+```
+
 #### Day
+
+```javascript
+
+```
 
 #### Week day
 
+```javascript
+
+```
+
 #### Hour
+
+```javascript
+
+```
 
 #### Minute
 
+```javascript
+
+```
+
 #### Timezone
 
+```javascript
+
+```
+
 #### Timezone offset
+
+```javascript
+
+```
 
