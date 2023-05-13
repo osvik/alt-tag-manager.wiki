@@ -111,3 +111,24 @@ container.variables.now.timezone
 container.variables.now.timezoneOffset
 ```
 
+### Cookie
+
+Please note that set and delete may not work for certain cookies, depending on path and domain. Always test. 
+
+#### Set
+
+```javascript
+container.variables.setCookie("foo", "bar", 5); 
+```
+
+#### Get
+
+```javascript
+container.variables.getCookie("foo"); 
+```
+
+#### Delete
+
+```javascript
+container.variables.deleteCookie("foo");
+```
