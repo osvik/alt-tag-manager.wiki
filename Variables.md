@@ -111,23 +111,27 @@ container.variables.now.timezone
 container.variables.now.timezoneOffset
 ```
 
-### Cookie
+### Cookies
 
-Please note that set and delete may not work for certain cookies, depending on path and domain. Always test. 
+Cookie handling variables are useful mainly to integrate with a cookie consent system using `container.consent`.
 
-#### Set
+Please note that `setCookie` and `deleteCookie` may not work for certain cookies, depending on path and domain. Always test. 
+
+#### Set cookie
+
+The first parameter is the cookie name, followed by cookie value and number of days until it expires.
 
 ```javascript
 container.variables.setCookie("foo", "bar", 5); 
 ```
 
-#### Get
+#### Get cookie
 
 ```javascript
 container.variables.getCookie("foo"); 
 ```
 
-#### Delete
+#### Delete cookie
 
 ```javascript
 container.variables.deleteCookie("foo");
